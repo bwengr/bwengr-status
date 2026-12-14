@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "bwengr.com",
-    "status": "operational",
-    "responseTime": 180,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "drainageplans.la",
-    "status": "operational",
-    "responseTime": 227,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "gradingplans.la",
-    "status": "operational",
-    "responseTime": 132,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "civilengineer.la",
-    "status": "operational",
-    "responseTime": 364,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "bw.engineering",
-    "status": "operational",
-    "responseTime": 506,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "losangeles.engineering",
-    "status": "operational",
-    "responseTime": 431,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T02:27:04+00:00",
-    "service": "api.bwengr.com",
-    "status": "operational",
-    "responseTime": 156,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "bwengr.com",
-    "status": "operational",
-    "responseTime": 145,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "drainageplans.la",
-    "status": "operational",
-    "responseTime": 113,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "gradingplans.la",
-    "status": "operational",
-    "responseTime": 132,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "civilengineer.la",
-    "status": "operational",
-    "responseTime": 204,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "bw.engineering",
-    "status": "operational",
-    "responseTime": 254,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "losangeles.engineering",
-    "status": "operational",
-    "responseTime": 216,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-14T09:15:24+00:00",
-    "service": "api.bwengr.com",
-    "status": "operational",
-    "responseTime": 329,
-    "httpCode": 200
-  },
-  {
     "timestamp": "2026-11-14T15:51:31+00:00",
     "service": "bwengr.com",
     "status": "operational",
@@ -4015,6 +3917,55 @@
     "service": "api.bwengr.com",
     "status": "operational",
     "responseTime": 351,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "bwengr.com",
+    "status": "operational",
+    "responseTime": 207,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "drainageplans.la",
+    "status": "operational",
+    "responseTime": 424,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "gradingplans.la",
+    "status": "operational",
+    "responseTime": 330,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "civilengineer.la",
+    "status": "operational",
+    "responseTime": 412,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "bw.engineering",
+    "status": "operational",
+    "responseTime": 204,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "losangeles.engineering",
+    "status": "operational",
+    "responseTime": 186,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-14T10:50:41+00:00",
+    "service": "api.bwengr.com",
+    "status": "operational",
+    "responseTime": 308,
     "httpCode": 200
   }
 ]
