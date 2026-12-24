@@ -1,54 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "bwengr.com",
-    "status": "operational",
-    "responseTime": 692,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "drainageplans.la",
-    "status": "operational",
-    "responseTime": 590,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "gradingplans.la",
-    "status": "operational",
-    "responseTime": 459,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "civilengineer.la",
-    "status": "operational",
-    "responseTime": 497,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "bw.engineering",
-    "status": "operational",
-    "responseTime": 818,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "losangeles.engineering",
-    "status": "operational",
-    "responseTime": 916,
-    "httpCode": 200
-  },
-  {
-    "timestamp": "2026-11-24T18:03:46+00:00",
-    "service": "api.bwengr.com",
-    "status": "operational",
-    "responseTime": 774,
-    "httpCode": 200
-  },
-  {
     "timestamp": "2026-11-25T02:18:02+00:00",
     "service": "bwengr.com",
     "status": "operational",
@@ -4211,6 +4162,55 @@
     "service": "api.bwengr.com",
     "status": "operational",
     "responseTime": 407,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "bwengr.com",
+    "status": "operational",
+    "responseTime": 214,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "drainageplans.la",
+    "status": "operational",
+    "responseTime": 149,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "gradingplans.la",
+    "status": "operational",
+    "responseTime": 126,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "civilengineer.la",
+    "status": "operational",
+    "responseTime": 367,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "bw.engineering",
+    "status": "operational",
+    "responseTime": 203,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "losangeles.engineering",
+    "status": "operational",
+    "responseTime": 158,
+    "httpCode": 200
+  },
+  {
+    "timestamp": "2026-12-24T20:50:54+00:00",
+    "service": "api.bwengr.com",
+    "status": "operational",
+    "responseTime": 258,
     "httpCode": 200
   }
 ]
